@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>HTML + CSS</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!--Menu-->
+    <nav class="topheader">
+      <a href="" class="logo">
+        <img height="50px" width="230px" src="logo.png" alt="" />
+      </a>
+
+      <ul class="Menu-Horizontal">
+        <li><a href="">Banca Virtual</a></li>
+        <li>
+          <a href="">Productos</a>
+          <ul class="Menu-Vertical">
+            <li><a href="">Cuentas Depósitos</a></li>
+            <li><a href="">Préstamos Créditos</a></li>
+            <li><a href="">Tarjetas</a></li>
+            <li><a href="">Servicios Adicionales</a></li>
+          </ul>
+        </li>
+        <li><a href="">Promociones</a></li>
+        <li><a href="">Contáctanos</a></li>
+        <li><a href="">Ayuda</a></li>
+      </ul>
+    </nav>
+    <!--Seccion Banca <-->
+    <section class="seccion-banca">
+      <div class="div-gral-banca">
+        <div class="div-banca-texto">
+          <h2>Seccion Banca</h2>
+          <p>
+            Se conoce como banca al gran número de entidades o corporaciones que
+            conforman el sistema bancario. Llevan a cabo su labor específica de
+            captación de financiación y otorgamiento de préstamos de recursos en
+            el mercado económico y financiero.
+          </p>
+          <p>
+            La principal finalidad y explicación de la existencia de este sector
+            es la necesidad de que determinadas organizaciones sean las
+            encargadas de llevar a cabo operaciones de intermediación
+            financiera. De este modo, es posible que el dinero se mueva de un
+            lugar a otro ajustándose a unos determinados riesgos y plazos que
+            marca la realidad financiera.
+          </p>
+        </div>
+
+        <div class="div-banca-img">
+          <img height="230px" width="450px" src="da1.png" />
+        </div>
+      </div>
+    </section>
+
+    <!--SECCION PROMOCIONES-->
+    <section class="seccion-promo">
+      <div class="div-gral-promo">
+        <div class="div-promo-texto">
+          <h2>Seccion Promociones</h2>
+          <p>
+            La promoción de productos es un aspecto importante en el marketing de productos. Uno de los principales objetivos de la promoción del producto es aumentar las ventas al expandir el reconocimiento del producto ante los compradores, al igual que los beneficios para los clientes potenciales.
+          </p>
+          <p>
+            La principal finalidad y explicación de la existencia de este sector
+            es la necesidad de que determinadas organizaciones sean las
+            encargadas de llevar a cabo operaciones de intermediación
+            financiera. De este modo, es posible que el dinero se mueva de un
+            lugar a otro ajustándose a unos determinados riesgos y plazos que
+            marca la realidad financiera.
+          </p>
+
+        </div>
+        <div class="div-promo-video">
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/Xj7uGkVzzoQ?si=DXLj6io20bxHDiuI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+    <section class ="seccion-formulario">
+      <div class ="div-cont-formulario">
+        <h2>Formulario de Registros</h2>
+        <p>Complete todos los campos</p>
+        <form class ="formulario about">
+          <!--input/label-->
+          <div class="campo">
+            <label for ="nombre">Nombres Apellidos</label>
+            <input type ="text" id="nombre" name="nambre" placeholder="Ingrese sus nombres"></input>
+          </div>
+
+          <!--Lista desplegable-->
+          <div class="campo">
+            <label for ="productos">Productos:</label>
+            <select id="productos" name ="productos">
+              <option value ="">Seleccione un producto</option>
+              <option value ="">Ropa</option>
+              <option value ="">Electronica</option>
+              <option value ="">Calzado</option>
+              <option value ="">Accesorios</option>
+            </select>
+          </div>
+
+          <!--radio-->
+          <div class ="campo">
+            <label>Sexo:</label>
+            <ul class="lista-radio">
+              <li><label><input type="radio" name="Sexo" value="M">Masculino</label></li>
+              <li><label><input type="radio" name="Sexo" value="F">Femenino</label></li>
+            </ul>
+          </div>
+          <button type="submit">Enviar</button>
+        </div>
+      </form>
+      
+  </body>
+    <!-- PIE DE PAGINA -->
+
+    <section id="footer">
+      <footer class="footer">
+        <div class="footer-container">
+          <!-- Logo y nombre de sitio -->
+          <div class="footer-brand">
+            <img
+              src="senati-logo.png.png"
+              alt="Logo"
+              class="footer-logo"
+            />
+            <p>SENATI</p>
+            <small>© 2025 Todos los derechos reservados</small>
+          </div>
+
+          <!-- Enlaces legales -->
+          <div class="footer-links">
+            <h4>Legal</h4>
+            <a href="/Documentos/3.politica-privacidad.pdf"
+              >Política de Privacidad</a
+            >
+            <!-- Dentro de href llama a un documento pdf con la poltica-->
+            <a href="#">Términos y Condiciones</a>
+            <!-- Dentro de href llama a un documento pdf con los terminos y condiciones-->
+            <a href="leyprotecciondatos.pdf">Protección de Datos</a>
+          </div>
+
+          <!-- Redes sociales con íconos personalizados -->
+          <div class="footer-social">
+            <h4>Síguenos</h4>
+            <a href="#"
+              ><img
+                src="https://cdn-icons-png.flaticon.com/512/145/145802.png"
+                alt="Facebook"
+                class="social-icon"
+            /></a>
+            <a href="#"
+              ><img
+                src="https://cdn-icons-png.flaticon.com/512/145/145812.png"
+                alt="Instagram"
+                class="social-icon"
+            /></a>
+            <a href="#"
+              ><img
+                src="https://cdn-icons-png.flaticon.com/512/145/145807.png"
+                alt="LinkedIn"
+                class="social-icon"
+            /></a>
+            <a href="#"
+              ><img
+                src="https://cdn-icons-png.flaticon.com/512/145/145806.png"
+                alt="Twitter"
+                class="social-icon"
+            /></a>
+          </div>
+        </div>
+      </footer>
+    </section>
+</html>
